@@ -4,7 +4,6 @@ fastapi
 uvicorn
 streamlit
 pandas
-logging
 plotly
 groq
 python-dotenv
